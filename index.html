@@ -235,6 +235,46 @@
     .testimonial-name { font-size: 0.86rem; font-weight: 700; color: #f2f2f2; line-height: 1.35; }
     .testimonial-role { font-size: 0.76rem; color: var(--gray); margin-top: 2px; line-height: 1.35; }
 
+    .calc { background: var(--black-soft); border-top: 1px solid rgba(255,255,255,0.04); border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .calc-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; align-items: start; }
+    .calc-form-card, .calc-result-card {
+      background: var(--black-card); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 18px; padding: 28px 26px; box-shadow: var(--shadow);
+    }
+    .calc-result-card {
+      background: linear-gradient(180deg, #201c0a 0%, #181818 100%);
+      border-color: rgba(245, 196, 0, 0.25); position: sticky; top: 90px;
+    }
+    .calc-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .calc-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+    .calc-field label { font-size: 0.82rem; font-weight: 600; color: #e6e6e6; }
+    .calc-field .hint { color: var(--gray); font-weight: 400; font-size: 0.74rem; }
+    .calc-field input {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      background: #101010; border: 1px solid rgba(255,255,255,0.12);
+      color: var(--white); font-family: inherit; font-size: 0.96rem;
+      outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .calc-field input:focus { border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(245,196,0,0.12); }
+    .calc-field input::placeholder { color: #6b6b6b; }
+    .calc-note { margin-top: 16px; font-size: 0.78rem; color: var(--gray); line-height: 1.7; }
+    .calc-result-card h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 18px; color: #f2f2f2; }
+    .calc-result-card h3 .yellow { color: var(--yellow); }
+    .calc-rows { display: flex; flex-direction: column; gap: 12px; }
+    .calc-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 0.9rem; }
+    .calc-row span:first-child { color: var(--gray); }
+    .calc-row span:last-child { font-weight: 700; color: #f0f0f0; font-variant-numeric: tabular-nums; text-align: right; }
+    .calc-row.hemat span:last-child { color: #8be0a4; }
+    .calc-row.total {
+      border-top: 1px solid rgba(245,196,0,0.25); padding-top: 14px; margin-top: 4px;
+      font-size: 1.05rem; align-items: center;
+    }
+    .calc-row.total span:first-child { color: #fff; font-weight: 700; }
+    .calc-row.total span:last-child { color: var(--yellow); font-size: 1.35rem; }
+    .calc-wa-btn { width: 100%; margin-top: 22px; padding: 15px 20px; white-space: normal; text-align: center; }
+    .calc-wa-btn.disabled { opacity: 0.55; cursor: not-allowed; }
+    .calc-empty { margin-top: 12px; font-size: 0.78rem; color: var(--gray); }
+
     .order-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
     .steps { display: flex; flex-direction: column; gap: 16px; }
     .step {
@@ -302,6 +342,8 @@
     .wa-float:hover .wa-tooltip { opacity: 1; transform: translateX(0); }
 
     @media (max-width: 980px) {
+      .calc-grid { grid-template-columns: 1fr; }
+      .calc-result-card { position: static; }
       .testimonials-grid { grid-template-columns: 1fr 1fr; }
       .hero-inner { grid-template-columns: 1fr; gap: 28px; }
       .hero-stats { max-width: 480px; }
@@ -332,6 +374,10 @@
       .promo-discount .big { font-size: 2.4rem; }
       .testimonials-grid { grid-template-columns: 1fr; gap: 14px; }
       .testimonial-card { padding: 20px 18px; gap: 12px; }
+      .calc-form-card, .calc-result-card { padding: 20px 18px; }
+      .calc-form { grid-template-columns: 1fr; gap: 12px; }
+      .calc-field input { font-size: 16px; }
+      .calc-wa-btn { padding: 14px 16px; font-size: 0.92rem; }
       section { padding: 44px 0; }
       .catalog-meta { padding: 14px 14px; }
       .catalog-table thead th, .catalog-table tbody td { padding: 13px 12px; font-size: 0.88rem; }
@@ -371,6 +417,7 @@
       </a>
       <nav class="nav" aria-label="Navigasi utama">
         <a href="#katalog">Katalog</a>
+        <a href="#kalkulator">Kalkulator</a>
         <a href="#promo">Promo</a>
         <a href="#cara-pesan">Cara Pesan</a>
       </nav>
@@ -432,7 +479,7 @@
     </div>
   </div>
 
-  <!-- MET.ID katalog entry: last refresh 2026-12-31 21:11:41 WIB (testimoni section) -->
+  <!-- MET.ID katalog entry: last refresh 2026-12-31 23:01:27 WIB (kalkulator beton) -->
   <section class="catalog" id="katalog">
     <div class="container">
       <div class="section-head">
@@ -474,6 +521,57 @@
         </div>
         <div class="catalog-note">
           <strong>Catatan:</strong> Harga per m&sup3;, FA +20%. Harga dapat berubah tergantung lokasi proyek, volume, dan kondisi lapangan. Hubungi kami untuk penawaran final.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc" id="kalkulator">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Kalkulator Beton</div>
+        <h2>Hitung <span class="yellow">Volume &amp; Biaya</span> Sendiri</h2>
+        <p>Masukkan ukuran proyek Anda. Volume, subtotal, hemat, dan total bayar dihitung otomatis, lalu bisa langsung dikirim ke WhatsApp.</p>
+      </div>
+
+      <div class="calc-grid">
+        <div class="calc-form-card">
+          <form class="calc-form" id="calc-form" autocomplete="off" onsubmit="return false;">
+            <div class="calc-field">
+              <label for="calc-panjang">Panjang <span class="hint">(m)</span></label>
+              <input id="calc-panjang" type="number" inputmode="decimal" step="any" min="0" placeholder="Contoh: 10" value="10">
+            </div>
+            <div class="calc-field">
+              <label for="calc-lebar">Lebar <span class="hint">(m)</span></label>
+              <input id="calc-lebar" type="number" inputmode="decimal" step="any" min="0" placeholder="Contoh: 5" value="5">
+            </div>
+            <div class="calc-field">
+              <label for="calc-tebal">Tebal <span class="hint">(cm)</span></label>
+              <input id="calc-tebal" type="number" inputmode="decimal" step="any" min="0" placeholder="Contoh: 15" value="15">
+            </div>
+            <div class="calc-field">
+              <label for="calc-harga">Harga per m&sup3; <span class="hint">(Rp)</span></label>
+              <input id="calc-harga" type="number" inputmode="numeric" step="any" min="0" placeholder="Contoh: 1182000" value="1182000">
+            </div>
+            <div class="calc-field">
+              <label for="calc-diskon">Diskon <span class="hint">(%)</span></label>
+              <input id="calc-diskon" type="number" inputmode="decimal" step="any" min="0" max="100" placeholder="Contoh: 1" value="1">
+            </div>
+          </form>
+          <p class="calc-note">Rumus: <strong>Volume (m&sup3;) = Panjang &times; Lebar &times; (Tebal &divide; 100)</strong>. Harga per m&sup3; bisa disesuaikan dengan katalog (FA +20%).</p>
+        </div>
+
+        <div class="calc-result-card">
+          <h3>Ringkasan <span class="yellow">Perhitungan</span></h3>
+          <div class="calc-rows">
+            <div class="calc-row"><span>Volume beton</span><span id="calc-volume">-</span></div>
+            <div class="calc-row"><span>Harga per m&sup3;</span><span id="calc-harga-tampil">-</span></div>
+            <div class="calc-row"><span>Subtotal</span><span id="calc-subtotal">-</span></div>
+            <div class="calc-row hemat"><span>Hemat (diskon)</span><span id="calc-hemat">-</span></div>
+            <div class="calc-row total"><span>Total Bayar</span><span id="calc-total">-</span></div>
+          </div>
+          <a class="btn btn-primary calc-wa-btn" id="calc-wa" href="https://wa.me/628212564168" target="_blank" rel="noopener noreferrer">Kirim Pesanan ke WhatsApp</a>
+          <p class="calc-empty">Pastikan angka sudah sesuai sebelum mengirim pesanan.</p>
         </div>
       </div>
     </div>
@@ -625,6 +723,100 @@
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>
   </a>
+
+  <script>
+    (function () {
+      var WA_NUMBER = '628212564168';
+      var ids = ['calc-panjang', 'calc-lebar', 'calc-tebal', 'calc-harga', 'calc-diskon'];
+      var el = {};
+      ids.forEach(function (id) { el[id] = document.getElementById(id); });
+      var out = {
+        volume: document.getElementById('calc-volume'),
+        harga: document.getElementById('calc-harga-tampil'),
+        subtotal: document.getElementById('calc-subtotal'),
+        hemat: document.getElementById('calc-hemat'),
+        total: document.getElementById('calc-total')
+      };
+      var waBtn = document.getElementById('calc-wa');
+
+      function angka(input) {
+        var v = parseFloat(String(input.value).replace(',', '.'));
+        return isFinite(v) ? v : NaN;
+      }
+
+      function rp(n) {
+        return 'Rp ' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      function desimal(n) {
+        return n.toFixed(3).replace(/0+$/, '').replace(/\.$/, '').replace('.', ',');
+      }
+
+      function reset() {
+        out.volume.textContent = '-';
+        out.harga.textContent = '-';
+        out.subtotal.textContent = '-';
+        out.hemat.textContent = '-';
+        out.total.textContent = '-';
+        waBtn.href = 'https://wa.me/' + WA_NUMBER;
+        waBtn.classList.add('disabled');
+        waBtn.setAttribute('aria-disabled', 'true');
+      }
+
+      function hitung() {
+        var p = angka(el['calc-panjang']);
+        var l = angka(el['calc-lebar']);
+        var t = angka(el['calc-tebal']);
+        var harga = angka(el['calc-harga']);
+        var diskon = angka(el['calc-diskon']);
+
+        if (!(p > 0 && l > 0 && t > 0 && harga >= 0 && diskon >= 0 && diskon <= 100)) {
+          reset();
+          return;
+        }
+
+        var volume = Math.round(p * l * (t / 100) * 1000) / 1000;
+        var subtotal = harga * volume;
+        var hemat = Math.round(subtotal * diskon / 100);
+        var total = subtotal - hemat;
+
+        out.volume.textContent = desimal(volume) + ' m³';
+        out.harga.textContent = rp(harga);
+        out.subtotal.textContent = rp(subtotal);
+        out.hemat.textContent = '-' + rp(hemat);
+        out.total.textContent = rp(total);
+
+        var pesan = [
+          'Halo MET.ID, saya ingin memesan beton ready mix:',
+          'Panjang: ' + desimal(p) + ' m',
+          'Lebar: ' + desimal(l) + ' m',
+          'Tebal: ' + desimal(t) + ' cm',
+          'Volume: ' + desimal(volume) + ' m³',
+          'Harga per m³: ' + rp(harga),
+          'Subtotal: ' + rp(subtotal),
+          'Diskon: ' + desimal(diskon) + '% (Hemat ' + rp(hemat) + ')',
+          'Total Bayar: ' + rp(total),
+          '',
+          'Mohon info ketersediaan & jadwal pengiriman ke lokasi saya. Terima kasih.'
+        ].join('\n');
+
+        waBtn.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(pesan);
+        waBtn.classList.remove('disabled');
+        waBtn.removeAttribute('aria-disabled');
+      }
+
+      ids.forEach(function (id) {
+        el[id].addEventListener('input', hitung);
+      });
+      waBtn.addEventListener('click', function (e) {
+        if (waBtn.classList.contains('disabled')) {
+          e.preventDefault();
+          el['calc-panjang'].focus();
+        }
+      });
+      hitung();
+    })();
+  </script>
 
 </body>
 </html>
