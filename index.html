@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MET.ID - Katalog harga beton ready mix premium. Siap kirim se-Jabodetabek dengan kualitas terjamin.">
-  <title>MET.ID | Katalog Harga Beton Ready Mix Premium</title>
+  <meta name="description" content="MET.ID - Ready Mix Concrete Bogor & Jabodetabek. Katalog harga beton per m3, FA +20%, siap kirim se-Jabodetabek.">
+  <title>MET.ID - Ready Mix Concrete Bogor & Jabodetabek</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,7 +13,6 @@
       --black: #0a0a0a;
       --black-soft: #141414;
       --black-card: #1a1a1a;
-      --black-muted: #222222;
       --yellow: #f5c400;
       --yellow-light: #ffd84d;
       --yellow-dark: #d4a900;
@@ -22,19 +21,9 @@
       --gray-dark: #7a7a7a;
       --radius: 14px;
       --shadow: 0 10px 30px rgba(0,0,0,0.35);
-      --transition: 0.25s ease;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: 'Poppins', system-ui, -apple-system, sans-serif;
       background: var(--black);
@@ -42,38 +31,20 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 92%);
-      margin: 0 auto;
-    }
-
-    /* Top bar */
     .topbar {
       background: linear-gradient(90deg, var(--yellow-dark), var(--yellow), var(--yellow-dark));
       color: #111;
       text-align: center;
       padding: 10px 16px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
-      letter-spacing: 0.2px;
     }
+    .topbar span { font-weight: 800; }
 
-    .topbar span {
-      font-weight: 800;
-    }
-
-    /* Header */
     .header {
       background: rgba(10, 10, 10, 0.96);
       border-bottom: 1px solid rgba(245, 196, 0, 0.18);
@@ -82,7 +53,6 @@
       z-index: 50;
       backdrop-filter: blur(8px);
     }
-
     .header-inner {
       display: flex;
       align-items: center;
@@ -91,907 +61,239 @@
       padding: 16px 0;
       flex-wrap: wrap;
     }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
+    .brand { display: flex; align-items: center; gap: 12px; }
     .brand-mark {
-      width: 46px;
-      height: 46px;
-      background: var(--yellow);
-      color: #111;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 1.1rem;
-      letter-spacing: 0.5px;
+      width: 46px; height: 46px;
+      background: var(--yellow); color: #111;
+      border-radius: 10px; display: grid; place-items: center;
+      font-weight: 800; font-size: 1.1rem;
       box-shadow: 0 6px 18px rgba(245, 196, 0, 0.25);
       flex-shrink: 0;
     }
-
-    .brand-name {
-      font-size: 1.6rem;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      line-height: 1.1;
-    }
-
-    .brand-name .dot {
-      color: var(--yellow);
-    }
-
+    .brand-name { font-size: 1.6rem; font-weight: 800; line-height: 1.1; }
+    .brand-name .dot { color: var(--yellow); }
     .brand-tagline {
-      font-size: 0.72rem;
-      color: var(--gray);
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-      margin-top: 2px;
+      font-size: 0.72rem; color: var(--gray);
+      letter-spacing: 1.5px; text-transform: uppercase; margin-top: 2px;
     }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 10px 20px;
-      flex-wrap: wrap;
-      font-size: 0.9rem;
-      color: #e6e6e6;
-    }
-
-    .nav a {
-      transition: color var(--transition);
-      position: relative;
-    }
-
-    .nav a:hover {
-      color: var(--yellow);
-    }
-
+    .nav { display: flex; gap: 10px 20px; flex-wrap: wrap; font-size: 0.9rem; color: #e6e6e6; }
+    .nav a:hover { color: var(--yellow); }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 12px 24px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      border: none;
-      cursor: pointer;
-      transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
-      font-family: inherit;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 12px 24px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;
+      border: none; cursor: pointer; transition: 0.25s ease; font-family: inherit; white-space: nowrap;
     }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--yellow); color: #111; box-shadow: 0 8px 24px rgba(245,196,0,0.25); }
+    .btn-primary:hover { background: var(--yellow-light); }
+    .btn-outline { background: transparent; color: var(--yellow); border: 1.5px solid var(--yellow); }
+    .btn-outline:hover { background: rgba(245,196,0,0.08); }
 
-    .btn:hover {
-      transform: translateY(-2px);
-    }
+    .banner-wrap { background: #000; border-bottom: 1px solid rgba(245,196,0,0.15); }
+    .banner { width: 100%; height: auto; display: block; max-height: 620px; object-fit: cover; margin: 0 auto; }
 
-    .btn-primary {
-      background: var(--yellow);
-      color: #111;
-      box-shadow: 0 8px 24px rgba(245, 196, 0, 0.25);
-    }
-
-    .btn-primary:hover {
-      background: var(--yellow-light);
-      box-shadow: 0 10px 28px rgba(245, 196, 0, 0.35);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--yellow);
-      border: 1.5px solid var(--yellow);
-    }
-
-    .btn-outline:hover {
-      background: rgba(245, 196, 0, 0.08);
-    }
-
-    /* Banner */
-    .banner-wrap {
-      background: #000;
-      border-bottom: 1px solid rgba(245, 196, 0, 0.15);
-    }
-
-    .banner {
-      width: 100%;
-      height: auto;
-      display: block;
-      max-height: 620px;
-      object-fit: cover;
-      margin: 0 auto;
-    }
-
-    /* Hero text under banner */
     .hero {
-      padding: 56px 0 28px;
+      padding: 52px 0 24px;
       background: radial-gradient(ellipse at top, #1f1a08 0%, var(--black) 60%);
-      position: relative;
     }
-
     .hero-inner {
       display: grid;
       grid-template-columns: 1.4fr 1fr;
       gap: 32px;
       align-items: end;
     }
-
     .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--yellow);
-      font-weight: 700;
-      font-size: 0.82rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 16px;
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--yellow); font-weight: 700; font-size: 0.8rem;
+      letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px;
     }
-
-    .eyebrow::before {
-      content: '';
-      width: 28px;
-      height: 3px;
-      background: var(--yellow);
-      border-radius: 2px;
-      flex-shrink: 0;
-    }
-
+    .eyebrow::before { content: ''; width: 28px; height: 3px; background: var(--yellow); border-radius: 2px; }
     .hero h1 {
-      font-size: clamp(2rem, 5vw, 3.4rem);
-      line-height: 1.15;
-      font-weight: 800;
-      margin-bottom: 18px;
-      letter-spacing: -0.5px;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.15; font-weight: 800; margin-bottom: 18px; letter-spacing: -0.5px;
     }
-
-    .hero h1 .highlight {
-      color: var(--yellow);
-    }
-
-    .hero p {
-      color: #d2d2d2;
-      font-size: 1.02rem;
-      max-width: 640px;
-      margin-bottom: 28px;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .hero-stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-
+    .hero h1 .highlight { color: var(--yellow); }
+    .hero p { color: #d2d2d2; font-size: 1.02rem; max-width: 680px; margin-bottom: 28px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .stat-card {
       background: linear-gradient(180deg, #1e1e1e, #161616);
       border: 1px solid rgba(255,255,255,0.06);
-      border-radius: var(--radius);
-      padding: 22px 20px;
-      text-align: center;
+      border-radius: var(--radius); padding: 22px 20px; text-align: center;
     }
+    .stat-value { font-size: 1.7rem; font-weight: 800; color: var(--yellow); line-height: 1.1; margin-bottom: 6px; }
+    .stat-label { font-size: 0.76rem; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; }
 
-    .stat-value {
-      font-size: 1.7rem;
-      font-weight: 800;
-      color: var(--yellow);
-      line-height: 1.1;
-      margin-bottom: 6px;
-    }
-
-    .stat-label {
-      font-size: 0.78rem;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    /* Promo */
-    .promo {
-      padding: 28px 0 10px;
-    }
-
+    .promo { padding: 24px 0 10px; }
     .promo-card {
       background: linear-gradient(135deg, #2a2205 0%, #1a170d 40%, #1a1a1a 100%);
       border: 1px solid rgba(245, 196, 0, 0.45);
-      border-radius: 18px;
-      padding: 28px 32px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
+      border-radius: 18px; padding: 28px 32px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
       box-shadow: 0 10px 40px rgba(245, 196, 0, 0.08);
-      position: relative;
-      overflow: hidden;
     }
-
-    .promo-card::after {
-      content: '';
-      position: absolute;
-      top: -60px;
-      right: -60px;
-      width: 180px;
-      height: 180px;
-      background: radial-gradient(circle, rgba(245,196,0,0.18), transparent 70%);
-      pointer-events: none;
-    }
-
     .promo-badge {
-      display: inline-block;
-      background: var(--yellow);
-      color: #111;
-      font-weight: 800;
-      font-size: 0.72rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 6px;
-      margin-bottom: 12px;
+      display: inline-block; background: var(--yellow); color: #111;
+      font-weight: 800; font-size: 0.72rem; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 6px 14px; border-radius: 6px; margin-bottom: 12px;
     }
-
-    .promo-text h2 {
-      font-size: clamp(1.3rem, 3vw, 1.9rem);
-      font-weight: 800;
-      margin-bottom: 8px;
-      line-height: 1.25;
-    }
-
-    .promo-text h2 .yellow {
-      color: var(--yellow);
-    }
-
-    .promo-text p {
-      color: #d6d6d6;
-      font-size: 0.96rem;
-      max-width: 700px;
-    }
-
-    .promo-text p strong {
-      color: var(--yellow-light);
-    }
-
+    .promo-text h2 { font-size: clamp(1.3rem, 3vw, 1.9rem); font-weight: 800; margin-bottom: 8px; line-height: 1.25; }
+    .promo-text h2 .yellow { color: var(--yellow); }
+    .promo-text p { color: #d6d6d6; font-size: 0.96rem; max-width: 720px; }
+    .promo-text p strong { color: var(--yellow-light); }
     .promo-discount {
-      text-align: center;
-      flex-shrink: 0;
-      padding: 10px 10px 10px 24px;
-      border-left: 1px solid rgba(245, 196, 0, 0.25);
-      min-width: 160px;
+      text-align: center; flex-shrink: 0; padding: 10px 10px 10px 24px;
+      border-left: 1px solid rgba(245,196,0,0.25); min-width: 160px;
     }
+    .promo-discount .big { font-size: 3.2rem; font-weight: 800; color: var(--yellow); line-height: 1; display: block; }
+    .promo-discount .label { font-size: 0.8rem; color: var(--gray); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 6px; display: block; }
 
-    .promo-discount .big {
-      font-size: 3.2rem;
-      font-weight: 800;
-      color: var(--yellow);
-      line-height: 1;
-      display: block;
-    }
+    section { padding: 60px 0; }
+    .section-head { margin-bottom: 32px; max-width: 720px; }
+    .section-head h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+    .section-head h2 .yellow { color: var(--yellow); }
+    .section-head p { color: var(--gray); font-size: 0.98rem; }
 
-    .promo-discount .label {
-      font-size: 0.8rem;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-top: 6px;
-      display: block;
-    }
-
-    /* Section shared */
-    section {
-      padding: 64px 0;
-    }
-
-    .section-head {
-      margin-bottom: 36px;
-      max-width: 680px;
-    }
-
-    .section-head.center {
-      text-align: center;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .section-head.center .eyebrow {
-      justify-content: center;
-    }
-
-    .section-head.center .eyebrow::before {
-      display: none;
-    }
-
-    .section-head.center .eyebrow::after {
-      content: '';
-      width: 28px;
-      height: 3px;
-      background: var(--yellow);
-      border-radius: 2px;
-      flex-shrink: 0;
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.7rem, 4vw, 2.5rem);
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 14px;
-      letter-spacing: -0.3px;
-    }
-
-    .section-head h2 .yellow {
-      color: var(--yellow);
-    }
-
-    .section-head p {
-      color: var(--gray);
-      font-size: 0.98rem;
-    }
-
-    /* Catalog */
-    .catalog {
-      background: var(--black-soft);
-      border-top: 1px solid rgba(255,255,255,0.04);
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-    }
-
+    .catalog { background: var(--black-soft); border-top: 1px solid rgba(255,255,255,0.04); border-bottom: 1px solid rgba(255,255,255,0.04); }
     .catalog-wrap {
-      background: var(--black-card);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
+      background: var(--black-card); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 18px; overflow: hidden; box-shadow: var(--shadow);
     }
-
-    .catalog-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 520px;
+    .catalog-meta {
+      padding: 16px 24px; background: #161616; border-bottom: 1px solid rgba(255,255,255,0.06);
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
     }
-
+    .catalog-meta .meta-left { color: #e8e8e8; font-size: 0.92rem; font-weight: 600; }
+    .catalog-meta .meta-badge {
+      display: inline-block; background: rgba(245,196,0,0.12); color: #ffd84d;
+      border: 1px solid rgba(245,196,0,0.35); padding: 6px 14px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 700;
+    }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .catalog-table { width: 100%; border-collapse: collapse; min-width: 480px; }
     .catalog-table thead th {
-      background: #1f1a08;
-      color: var(--yellow);
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      padding: 18px 24px;
-      text-align: left;
-      font-weight: 700;
-      border-bottom: 1px solid rgba(245, 196, 0, 0.25);
+      background: #1f1a08; color: var(--yellow); font-size: 0.8rem;
+      text-transform: uppercase; letter-spacing: 1.5px; padding: 18px 24px;
+      text-align: left; font-weight: 700; border-bottom: 1px solid rgba(245,196,0,0.25);
     }
-
-    .catalog-table thead th:last-child,
-    .catalog-table tbody td:last-child {
-      text-align: right;
-    }
-
-    .catalog-table tbody td {
-      padding: 16px 24px;
-      font-size: 0.96rem;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
-      vertical-align: middle;
-    }
-
-    .catalog-table tbody tr:hover {
-      background: rgba(245, 196, 0, 0.04);
-    }
-
-    .catalog-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .grade {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 700;
-      color: #f0f0f0;
-    }
-
-    .grade-dot {
-      width: 9px;
-      height: 9px;
-      background: var(--yellow);
-      border-radius: 50%;
-      flex-shrink: 0;
-      box-shadow: 0 0 0 4px rgba(245, 196, 0, 0.1);
-    }
-
-    .price {
-      font-weight: 700;
-      color: var(--yellow-light);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .price .unit {
-      color: var(--gray-dark);
-      font-weight: 500;
-      font-size: 0.82rem;
-      margin-left: 4px;
-    }
-
+    .catalog-table thead th:last-child, .catalog-table tbody td:last-child { text-align: right; }
+    .catalog-table tbody td { padding: 15px 24px; font-size: 0.96rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
+    .catalog-table tbody tr:hover { background: rgba(245, 196, 0, 0.04); }
+    .catalog-table tbody tr:last-child td { border-bottom: none; }
+    .grade { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; color: #f0f0f0; }
+    .grade-dot { width: 9px; height: 9px; background: var(--yellow); border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 0 4px rgba(245,196,0,0.1); }
+    .price { font-weight: 700; color: var(--yellow-light); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .price .unit { color: var(--gray-dark); font-weight: 500; font-size: 0.82rem; margin-left: 4px; }
     .catalog-note {
-      padding: 18px 24px;
-      background: #161616;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      font-size: 0.82rem;
-      color: var(--gray);
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      line-height: 1.7;
+      padding: 18px 24px; background: #161616; border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.82rem; color: var(--gray); line-height: 1.7;
     }
+    .catalog-note strong { color: #ddd; }
 
-    .catalog-note .note-icon {
-      color: var(--yellow);
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    .table-scroll {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    /* Keunggulan */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
-    }
-
-    .feature-card {
-      background: linear-gradient(180deg, #1e1e1e, #171717);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: var(--radius);
-      padding: 28px 24px;
-      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
-    }
-
-    .feature-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(245, 196, 0, 0.3);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
-    }
-
-    .feature-icon {
-      width: 52px;
-      height: 52px;
-      background: rgba(245, 196, 0, 0.1);
-      border: 1px solid rgba(245, 196, 0, 0.2);
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      margin-bottom: 18px;
-      color: var(--yellow);
-    }
-
-    .feature-icon svg {
-      width: 24px;
-      height: 24px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .feature-card h3 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: #f2f2f2;
-    }
-
-    .feature-card p {
-      font-size: 0.86rem;
-      color: var(--gray);
-      line-height: 1.75;
-    }
-
-    /* Cara Pesan */
-    .order {
-      background: var(--black-soft);
-      border-top: 1px solid rgba(255,255,255,0.04);
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-    }
-
-    .order-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: start;
-    }
-
-    .steps {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
+    .order-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+    .steps { display: flex; flex-direction: column; gap: 16px; }
     .step {
-      display: flex;
-      gap: 18px;
-      align-items: flex-start;
-      background: var(--black-card);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 14px;
-      padding: 22px 22px;
+      display: flex; gap: 16px; align-items: flex-start;
+      background: var(--black-card); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px; padding: 20px;
     }
-
     .step-num {
-      width: 42px;
-      height: 42px;
-      background: var(--yellow);
-      color: #111;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 1rem;
-      flex-shrink: 0;
+      width: 40px; height: 40px; background: var(--yellow); color: #111;
+      border-radius: 10px; display: grid; place-items: center; font-weight: 800; flex-shrink: 0;
     }
-
-    .step h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-      color: #f2f2f2;
-    }
-
-    .step p {
-      font-size: 0.86rem;
-      color: var(--gray);
-      line-height: 1.7;
-    }
-
+    .step h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 4px; color: #f2f2f2; }
+    .step p { font-size: 0.85rem; color: var(--gray); line-height: 1.7; }
     .order-cta {
       background: linear-gradient(180deg, #201c0a 0%, #181818 100%);
-      border: 1px solid rgba(245, 196, 0, 0.25);
-      border-radius: 18px;
-      padding: 36px 32px;
-      position: sticky;
-      top: 90px;
+      border: 1px solid rgba(245, 196, 0, 0.25); border-radius: 18px; padding: 32px 28px;
     }
+    .order-cta h3 { font-size: 1.45rem; font-weight: 800; margin-bottom: 10px; line-height: 1.3; }
+    .order-cta h3 .yellow { color: var(--yellow); }
+    .order-cta > p { color: var(--gray); font-size: 0.92rem; margin-bottom: 22px; line-height: 1.75; }
+    .order-cta .btn { width: 100%; padding: 15px 24px; font-size: 1rem; }
+    .contact-list { list-style: none; margin-top: 22px; display: flex; flex-direction: column; gap: 14px; }
+    .contact-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 0.88rem; color: #d8d8d8; }
+    .contact-list .icon { width: 20px; height: 20px; color: var(--yellow); flex-shrink: 0; margin-top: 2px; }
+    .contact-list .icon svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .contact-list span.muted { color: var(--gray); display: block; font-size: 0.8rem; }
 
-    .order-cta h3 {
-      font-size: 1.5rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      line-height: 1.3;
-    }
-
-    .order-cta h3 .yellow {
-      color: var(--yellow);
-    }
-
-    .order-cta > p {
-      color: var(--gray);
-      font-size: 0.92rem;
-      margin-bottom: 24px;
-      line-height: 1.75;
-    }
-
-    .order-cta .btn {
-      width: 100%;
-      padding: 15px 24px;
-      font-size: 1rem;
-    }
-
-    .contact-list {
-      list-style: none;
-      margin-top: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .contact-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      font-size: 0.88rem;
-      color: #d8d8d8;
-    }
-
-    .contact-list .icon {
-      width: 20px;
-      height: 20px;
-      color: var(--yellow);
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .contact-list .icon svg {
-      width: 20px;
-      height: 20px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .contact-list span.muted {
-      color: var(--gray);
-      display: block;
-      font-size: 0.8rem;
-    }
-
-    /* CTA band */
-    .cta-band {
-      padding: 56px 0 72px;
-    }
-
-    .cta-band-inner {
-      background: linear-gradient(135deg, var(--yellow) 0%, #e6b800 100%);
-      color: #111;
-      border-radius: 20px;
-      padding: 44px 40px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 28px;
-      box-shadow: 0 16px 50px rgba(245, 196, 0, 0.2);
-    }
-
-    .cta-band-inner h2 {
-      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 8px;
-    }
-
-    .cta-band-inner p {
-      font-size: 0.96rem;
-      color: #2a2400;
-      max-width: 620px;
-    }
-
-    .btn-dark {
-      background: #111;
-      color: var(--yellow);
-      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
-    }
-
-    .btn-dark:hover {
-      background: #222;
-    }
-
-    /* Footer */
     .footer {
-      padding: 36px 0 48px;
-      border-top: 1px solid rgba(245, 196, 0, 0.15);
-      background: #080808;
+      padding: 34px 0 44px; border-top: 1px solid rgba(245,196,0,0.15); background: #080808;
     }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    .footer-brand p {
-      color: var(--gray);
-      font-size: 0.86rem;
-      margin-top: 10px;
-      max-width: 340px;
-      line-height: 1.7;
-    }
-
-    .footer-meta {
-      text-align: right;
-      color: var(--gray);
-      font-size: 0.84rem;
-      line-height: 1.9;
-    }
-
-    .footer-meta a {
-      color: var(--yellow);
-      font-weight: 600;
-    }
-
+    .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+    .footer-brand p { color: var(--gray); font-size: 0.86rem; margin-top: 10px; max-width: 360px; line-height: 1.7; }
+    .footer-meta { text-align: right; color: var(--gray); font-size: 0.84rem; line-height: 1.9; }
+    .footer-meta a { color: var(--yellow); font-weight: 600; }
     .footer-bottom {
-      margin-top: 28px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      font-size: 0.78rem;
-      color: #777;
+      margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.78rem; color: #777;
     }
 
-    /* Floating WhatsApp */
     .wa-float {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      width: 60px;
-      height: 60px;
-      background: #25D366;
-      color: #fff;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
-      z-index: 100;
-      transition: transform var(--transition), box-shadow var(--transition);
-      text-decoration: none;
+      position: fixed; right: 22px; bottom: 22px; width: 60px; height: 60px;
+      background: #25D366; color: #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4); z-index: 100;
+      transition: transform 0.25s ease, box-shadow 0.25s ease; text-decoration: none;
     }
-
-    .wa-float:hover {
-      transform: scale(1.08) translateY(-2px);
-      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
-    }
-
-    .wa-float svg {
-      width: 30px;
-      height: 30px;
-      fill: currentColor;
-    }
-
+    .wa-float:hover { transform: scale(1.08) translateY(-2px); box-shadow: 0 12px 30px rgba(37,211,102,0.5); }
+    .wa-float svg { width: 30px; height: 30px; fill: currentColor; }
     .wa-float .wa-tooltip {
-      position: absolute;
-      right: 74px;
-      background: #1a1a1a;
-      color: #fff;
-      padding: 10px 16px;
-      border-radius: 10px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      white-space: nowrap;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
-      border: 1px solid rgba(255,255,255,0.08);
-      opacity: 0;
-      transform: translateX(8px);
-      pointer-events: none;
-      transition: all 0.2s ease;
+      position: absolute; right: 74px; background: #1a1a1a; color: #fff;
+      padding: 10px 16px; border-radius: 10px; font-size: 0.8rem; font-weight: 600;
+      white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.08); opacity: 0; transform: translateX(8px);
+      pointer-events: none; transition: all 0.2s ease;
     }
-
     .wa-float .wa-tooltip::after {
-      content: '';
-      position: absolute;
-      right: -6px;
-      top: 50%;
-      transform: translateY(-50%) rotate(45deg);
-      width: 12px;
-      height: 12px;
-      background: #1a1a1a;
-      border-right: 1px solid rgba(255,255,255,0.08);
-      border-top: 1px solid rgba(255,255,255,0.08);
+      content: ''; position: absolute; right: -6px; top: 50%; transform: translateY(-50%) rotate(45deg);
+      width: 12px; height: 12px; background: #1a1a1a;
+      border-right: 1px solid rgba(255,255,255,0.08); border-top: 1px solid rgba(255,255,255,0.08);
     }
+    .wa-float:hover .wa-tooltip { opacity: 1; transform: translateX(0); }
 
-    .wa-float:hover .wa-tooltip {
-      opacity: 1;
-      transform: translateX(0);
-    }
-
-    /* Responsive */
     @media (max-width: 980px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-      .hero-stats {
-        max-width: 480px;
-      }
-      .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .order-layout {
-        grid-template-columns: 1fr;
-      }
-      .order-cta {
-        position: static;
-      }
-      .promo-card {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .promo-discount {
-        border-left: none;
-        border-top: 1px solid rgba(245, 196, 0, 0.25);
-        padding: 20px 0 0 0;
-        text-align: left;
-        min-width: 0;
-        width: 100%;
-      }
-      .cta-band-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .footer-meta {
-        text-align: left;
-      }
+      .hero-inner { grid-template-columns: 1fr; gap: 28px; }
+      .hero-stats { max-width: 480px; }
+      .order-layout { grid-template-columns: 1fr; }
+      .promo-card { flex-direction: column; align-items: flex-start; }
+      .promo-discount { border-left: none; border-top: 1px solid rgba(245,196,0,0.25); padding: 20px 0 0 0; text-align: left; min-width: 0; width: 100%; }
+      .footer-meta { text-align: left; }
     }
-
     @media (max-width: 680px) {
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .nav {
-        width: 100%;
-        justify-content: flex-start;
-      }
-      .header-cta {
-        width: 100%;
-      }
-      .header-cta .btn {
-        width: 100%;
-      }
-      .hero {
-        padding: 40px 0 20px;
-      }
-      .hero-stats {
-        grid-template-columns: 1fr 1fr;
-        max-width: none;
-      }
-      .features-grid {
-        grid-template-columns: 1fr;
-      }
-      .promo-card {
-        padding: 24px 22px;
-      }
-      .order-cta {
-        padding: 28px 22px;
-      }
-      .cta-band-inner {
-        padding: 32px 24px;
-      }
-      .wa-float .wa-tooltip {
-        display: none;
-      }
-      .catalog-table thead th,
-      .catalog-table tbody td {
-        padding: 14px 16px;
-      }
+      .header-inner { flex-direction: column; align-items: flex-start; }
+      .nav { width: 100%; }
+      .header-cta { width: 100%; }
+      .header-cta .btn { width: 100%; }
+      .hero { padding: 40px 0 20px; }
+      .hero-stats { grid-template-columns: 1fr 1fr; max-width: none; }
+      .promo-card { padding: 24px 22px; }
+      .wa-float .wa-tooltip { display: none; }
+      .catalog-table thead th, .catalog-table tbody td { padding: 14px 16px; }
     }
-
     @media (max-width: 420px) {
-      .hero-stats {
-        grid-template-columns: 1fr;
-      }
-      .stat-card {
-        padding: 18px 16px;
-      }
+      .hero-stats { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top bar -->
   <div class="topbar">
-    <span>MET.ID</span> &nbsp;&bull;&nbsp; Beton Ready Mix Premium &nbsp;&bull;&nbsp; Siap Kirim Se-Jabodetabek
+    <span>MET.ID</span> &nbsp;&bull;&nbsp; Ready Mix Concrete Bogor &amp; Jabodetabek &nbsp;&bull;&nbsp; Siap Kirim Se-Jabodetabek
   </div>
 
-  <!-- Header -->
   <header class="header">
     <div class="container header-inner">
       <a class="brand" href="#" aria-label="MET.ID Beranda">
         <div class="brand-mark">M</div>
         <div>
           <div class="brand-name">MET<span class="dot">.</span>ID</div>
-          <div class="brand-tagline">Ready Mix Premium</div>
+          <div class="brand-tagline">Ready Mix Concrete</div>
         </div>
       </a>
       <nav class="nav" aria-label="Navigasi utama">
         <a href="#katalog">Katalog</a>
-        <a href="#keunggulan">Keunggulan</a>
+        <a href="#promo">Promo</a>
         <a href="#cara-pesan">Cara Pesan</a>
       </nav>
       <div class="header-cta">
@@ -1000,18 +302,16 @@
     </div>
   </header>
 
-  <!-- Banner -->
   <div class="banner-wrap">
-    <img src="banner.jpg" alt="MET.ID - Beton Ready Mix Premium" class="banner">
+    <img src="banner.jpg" alt="MET.ID - Ready Mix Concrete Bogor dan Jabodetabek" class="banner">
   </div>
 
-  <!-- Hero -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-content">
-        <div class="eyebrow">Solusi Beton Terpercaya</div>
-        <h1>Kualitas Premium untuk <span class="highlight">Proyek Terbaik</span> Anda</h1>
-        <p>MET.ID menyediakan beton ready mix dengan mutu terjamin, harga transparan, dan layanan pengiriman yang tepat waktu untuk mendukung kelancaran proyek Anda di seluruh Jabodetabek.</p>
+        <div class="eyebrow">Bogor &amp; Jabodetabek</div>
+        <h1>Ready Mix Concrete <span class="highlight">Terpercaya</span> untuk Proyek Anda</h1>
+        <p>MET.ID menyediakan beton ready mix dengan mutu terjamin, harga transparan, dan layanan pengiriman tepat waktu untuk mendukung kelancaran proyek Anda di Bogor dan seluruh Jabodetabek.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://wa.me/628212564168?text=Halo%20MET.ID%2C%20saya%20ingin%20mendapatkan%20penawaran%20harga%20beton%20ready%20mix." target="_blank" rel="noopener noreferrer">Dapatkan Penawaran</a>
           <a class="btn btn-outline" href="#katalog">Lihat Katalog</a>
@@ -1027,226 +327,115 @@
           <div class="stat-label">Diskon Proyek</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">JKT</div>
-          <div class="stat-label">Siap Kirim</div>
+          <div class="stat-value">Bogor</div>
+          <div class="stat-label">&amp; Jabodetabek</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">24/7</div>
-          <div class="stat-label">Respon Cepat</div>
+          <div class="stat-value">FA+20%</div>
+          <div class="stat-label">Katalog Harga</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Promo -->
-  <div class="promo">
+  <div class="promo" id="promo">
     <div class="container">
       <div class="promo-card">
         <div class="promo-text">
           <span class="promo-badge">Promo Spesial</span>
           <h2>Diskon <span class="yellow">1%</span> untuk Proyek Jalan</h2>
-          <p>Dapatkan potongan harga spesial untuk proyek jalan dengan luas minimal <strong>P &times; L 1000 m&sup2;</strong>. Hubungi tim kami untuk mendapatkan penawaran terbaik sesuai kebutuhan proyek Anda.</p>
+          <p>Diskon 1% untuk proyek jalan, minimum <strong>1.000 m&sup2;</strong> (P &times; L). Siap kirim se-Jabodetabek. Hubungi kami untuk penawaran terbaik sesuai kebutuhan proyek Anda.</p>
         </div>
         <div class="promo-discount">
           <span class="big">1%</span>
-          <span class="label">Diskon Proyek</span>
+          <span class="label">Diskon Proyek Jalan</span>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Katalog -->
   <section class="catalog" id="katalog">
     <div class="container">
       <div class="section-head">
         <div class="eyebrow">Katalog Harga</div>
-        <h2>Harga Beton Ready Mix <span class="yellow">Per m&sup3;</span></h2>
-        <p>Pilih mutu beton yang sesuai dengan kebutuhan proyek Anda. Harga transparan dan kompetitif dengan kualitas premium.</p>
-        <p style="margin-top:10px;"><span style="display:inline-block;background:rgba(245,196,0,0.12);color:#ffd84d;border:1px solid rgba(245,196,0,0.35);padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700;letter-spacing:0.3px;">Katalog Harga (FA +20%)</span></p>
+        <h2>List Harga Beton <span class="yellow">per m&sup3;</span></h2>
+        <p>Pilih mutu beton yang sesuai dengan kebutuhan proyek Anda. Harga transparan dan kompetitif untuk area Bogor &amp; Jabodetabek.</p>
       </div>
 
       <div class="catalog-wrap">
+        <div class="catalog-meta">
+          <div class="meta-left">Harga per m&sup3;</div>
+          <div class="meta-badge">FA +20%</div>
+        </div>
         <div class="table-scroll">
           <table class="catalog-table" aria-label="Daftar harga beton ready mix per meter kubik">
             <thead>
               <tr>
                 <th>Mutu Beton</th>
-                <th>Harga per m&sup3;</th>
+                <th>Harga</th>
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>B-0</span></td>
-                <td><span class="price">Rp 1.182.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-100</span></td>
-                <td><span class="price">Rp 1.242.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-125</span></td>
-                <td><span class="price">Rp 1.260.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-150</span></td>
-                <td><span class="price">Rp 1.278.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-175</span></td>
-                <td><span class="price">Rp 1.302.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-200</span></td>
-                <td><span class="price">Rp 1.362.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-225</span></td>
-                <td><span class="price">Rp 1.398.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-250</span></td>
-                <td><span class="price">Rp 1.410.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-275</span></td>
-                <td><span class="price">Rp 1.428.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-300</span></td>
-                <td><span class="price">Rp 1.446.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-325</span></td>
-                <td><span class="price">Rp 1.458.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-350</span></td>
-                <td><span class="price">Rp 1.472.400<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-375</span></td>
-                <td><span class="price">Rp 1.488.000<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
-              <tr>
-                <td><span class="grade"><span class="grade-dot"></span>K-400</span></td>
-                <td><span class="price">Rp 1.503.600<span class="unit">/ m&sup3;</span></span></td>
-              </tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>B-0</span></td><td><span class="price">Rp 1.182.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-100</span></td><td><span class="price">Rp 1.242.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-125</span></td><td><span class="price">Rp 1.260.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-150</span></td><td><span class="price">Rp 1.278.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-175</span></td><td><span class="price">Rp 1.302.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-200</span></td><td><span class="price">Rp 1.362.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-225</span></td><td><span class="price">Rp 1.398.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-250</span></td><td><span class="price">Rp 1.410.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-275</span></td><td><span class="price">Rp 1.428.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-300</span></td><td><span class="price">Rp 1.446.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-325</span></td><td><span class="price">Rp 1.458.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-350</span></td><td><span class="price">Rp 1.472.400<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-375</span></td><td><span class="price">Rp 1.488.000<span class="unit">/ m&sup3;</span></span></td></tr>
+              <tr><td><span class="grade"><span class="grade-dot"></span>K-400</span></td><td><span class="price">Rp 1.503.600<span class="unit">/ m&sup3;</span></span></td></tr>
             </tbody>
           </table>
         </div>
         <div class="catalog-note">
-          <span class="note-icon">&#9432;</span>
-          <span>Harga dapat berubah sewaktu-waktu tergantung lokasi proyek, volume pemesanan, dan kondisi lapangan. Hubungi kami untuk penawaran harga final dan konsultasi mutu yang paling tepat.</span>
+          <strong>Catatan:</strong> Harga per m&sup3;, FA +20%. Harga dapat berubah tergantung lokasi proyek, volume, dan kondisi lapangan. Hubungi kami untuk penawaran final.
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Keunggulan -->
-  <section class="features" id="keunggulan">
-    <div class="container">
-      <div class="section-head center">
-        <div class="eyebrow">Keunggulan Kami</div>
-        <h2>Mengapa Memilih <span class="yellow">MET.ID</span></h2>
-        <p>Kami berkomitmen memberikan produk berkualitas dan layanan profesional untuk setiap kebutuhan proyek Anda.</p>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M9 12l2 2 4-5"></path>
-              <path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"></path>
-            </svg>
-          </div>
-          <h3>Kualitas Terjamin</h3>
-          <p>Mutu beton terjaga dengan material pilihan dan proses produksi yang terkontrol untuk hasil yang kuat dan tahan lama.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="7" width="11" height="8" rx="1.5"></rect>
-              <path d="M14 10h4l3 3v2h-7v-5z"></path>
-              <circle cx="7.5" cy="17.5" r="1.5"></circle>
-              <circle cx="17.5" cy="17.5" r="1.5"></circle>
-            </svg>
-          </div>
-          <h3>Siap Kirim Se-Jabodetabek</h3>
-          <p>Armada siap mengantar ke seluruh wilayah Jabodetabek dengan penjadwalan yang fleksibel dan pengiriman tepat waktu.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 2v4"></path>
-              <path d="M12 18v4"></path>
-              <path d="M4.93 4.93l2.83 2.83"></path>
-              <path d="M16.24 16.24l2.83 2.83"></path>
-              <path d="M2 12h4"></path>
-              <path d="M18 12h4"></path>
-              <path d="M4.93 19.07l2.83-2.83"></path>
-              <path d="M16.24 7.76l2.83-2.83"></path>
-              <circle cx="12" cy="12" r="3"></circle>
-            </svg>
-          </div>
-          <h3>Harga Kompetitif</h3>
-          <p>Harga transparan dan bersaing dengan penawaran terbaik untuk kebutuhan proyek skala kecil hingga besar.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
-              <path d="M8 8h8"></path>
-              <path d="M8 12h5"></path>
-            </svg>
-          </div>
-          <h3>Respon & Konsultasi Cepat</h3>
-          <p>Tim kami siap membantu konsultasi pemilihan mutu beton yang tepat agar sesuai dengan spesifikasi dan anggaran proyek Anda.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Cara Pesan -->
   <section class="order" id="cara-pesan">
     <div class="container">
       <div class="order-layout">
-        <div class="order-left">
+        <div>
           <div class="section-head">
             <div class="eyebrow">Cara Pesan</div>
-            <h2>Pesan Beton <span class="yellow">Mudah & Cepat</span></h2>
-            <p>Proses pemesanan yang sederhana agar kebutuhan beton proyek Anda bisa segera terpenuhi tanpa ribet.</p>
+            <h2>Pesan Beton <span class="yellow">Mudah &amp; Cepat</span></h2>
+            <p>Proses pemesanan sederhana agar kebutuhan beton proyek Anda segera terpenuhi.</p>
           </div>
-
           <div class="steps">
             <div class="step">
               <div class="step-num">1</div>
               <div>
                 <h3>Konsultasi Kebutuhan</h3>
-                <p>Hubungi kami via WhatsApp dan sampaikan kebutuhan proyek Anda, seperti mutu beton, volume, lokasi, dan jadwal pengecoran.</p>
+                <p>Hubungi kami via WhatsApp. Sampaikan mutu beton, volume, lokasi, dan jadwal pengecoran.</p>
               </div>
             </div>
             <div class="step">
               <div class="step-num">2</div>
               <div>
                 <h3>Dapatkan Penawaran</h3>
-                <p>Tim kami akan memberikan rekomendasi mutu yang tepat beserta penawaran harga terbaik sesuai kebutuhan proyek Anda.</p>
+                <p>Kami berikan rekomendasi mutu yang tepat beserta penawaran harga terbaik.</p>
               </div>
             </div>
             <div class="step">
               <div class="step-num">3</div>
               <div>
-                <h3>Konfirmasi & Jadwal</h3>
-                <p>Setelah penawaran disepakati, tentukan jadwal pengiriman yang sesuai agar pengecoran berjalan lancar dan tepat waktu.</p>
+                <h3>Konfirmasi &amp; Jadwal</h3>
+                <p>Sepakati penawaran dan tentukan jadwal pengiriman sesuai kebutuhan proyek.</p>
               </div>
             </div>
             <div class="step">
               <div class="step-num">4</div>
               <div>
                 <h3>Pengiriman ke Lokasi</h3>
-                <p>Beton ready mix dikirim ke lokasi proyek Anda di area Jabodetabek dengan armada yang siap dan terkoordinasi.</p>
+                <p>Beton ready mix dikirim ke lokasi proyek Anda di area Bogor &amp; Jabodetabek.</p>
               </div>
             </div>
           </div>
@@ -1254,40 +443,23 @@
 
         <div class="order-cta">
           <h3>Butuh Penawaran <span class="yellow">Sekarang?</span></h3>
-          <p>Konsultasikan kebutuhan beton ready mix Anda bersama tim MET.ID. Kami siap membantu Anda memilih mutu yang tepat dengan harga terbaik.</p>
+          <p>Konsultasikan kebutuhan beton ready mix Anda bersama tim MET.ID. Kami siap membantu memilih mutu yang tepat dengan harga terbaik.</p>
           <a class="btn btn-primary" href="https://wa.me/628212564168?text=Halo%20MET.ID%2C%20saya%20ingin%20pesan%20beton%20ready%20mix.%20Mohon%20info%20penawaran%20untuk%20proyek%20saya." target="_blank" rel="noopener noreferrer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0;">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-            </svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             Chat WhatsApp Sekarang
           </a>
           <ul class="contact-list">
             <li>
-              <span class="icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-              </span>
-              <div>
-                <strong>WhatsApp / Telepon</strong>
-                <span class="muted">+62 821-2564-168</span>
-              </div>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span>
+              <div><strong>WhatsApp / Telepon</strong><span class="muted">0821-2564-168 (+62 821-2564-168)</span></div>
             </li>
             <li>
-              <span class="icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>
-              </span>
-              <div>
-                <strong>Layanan Responsif</strong>
-                <span class="muted">Siap membantu konsultasi kebutuhan proyek Anda</span>
-              </div>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+              <div><strong>Area Pengiriman</strong><span class="muted">Bogor &amp; Jabodetabek (siap kirim se-Jabodetabek)</span></div>
             </li>
             <li>
-              <span class="icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              </span>
-              <div>
-                <strong>Area Pengiriman</strong>
-                <span class="muted">Siap kirim se-Jabodetabek</span>
-              </div>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg></span>
+              <div><strong>Layanan Responsif</strong><span class="muted">Konsultasi cepat untuk kebutuhan proyek Anda</span></div>
             </li>
           </ul>
         </div>
@@ -1295,20 +467,6 @@
     </div>
   </section>
 
-  <!-- CTA Band -->
-  <div class="cta-band">
-    <div class="container">
-      <div class="cta-band-inner">
-        <div>
-          <h2>Siap Wujudkan Proyek yang Kokoh?</h2>
-          <p>Dapatkan beton ready mix berkualitas dengan harga terbaik dari MET.ID. Konsultasi gratis, respon cepat.</p>
-        </div>
-        <a class="btn btn-dark" href="https://wa.me/628212564168?text=Halo%20MET.ID%2C%20saya%20ingin%20konsultasi%20kebutuhan%20beton%20ready%20mix." target="_blank" rel="noopener noreferrer">Hubungi MET.ID</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
@@ -1317,27 +475,26 @@
             <div class="brand-mark">M</div>
             <div>
               <div class="brand-name">MET<span class="dot">.</span>ID</div>
-              <div class="brand-tagline">Ready Mix Premium</div>
+              <div class="brand-tagline">Ready Mix Concrete</div>
             </div>
           </div>
-          <p>Penyedia beton ready mix premium dengan layanan profesional dan pengiriman terpercaya untuk wilayah Jabodetabek.</p>
+          <p>MET.ID - Ready Mix Concrete Bogor &amp; Jabodetabek. Kualitas terjamin, harga transparan, siap kirim se-Jabodetabek.</p>
         </div>
         <div class="footer-meta">
-          <div><strong>WhatsApp:</strong> <a href="https://wa.me/628212564168" target="_blank" rel="noopener noreferrer">+62 821-2564-168</a></div>
-          <div><strong>Area:</strong> Jabodetabek</div>
-          <div><strong>Layanan:</strong> Beton Ready Mix</div>
+          <div><strong>WhatsApp:</strong> <a href="https://wa.me/628212564168" target="_blank" rel="noopener noreferrer">0821-2564-168</a></div>
+          <div><strong>Area:</strong> Bogor &amp; Jabodetabek</div>
+          <div><strong>Layanan:</strong> Ready Mix Concrete</div>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>&copy; 2026 MET.ID. All rights reserved.</div>
-        <div>Harga dapat berubah sewaktu-waktu tanpa pemberitahuan sebelumnya.</div>
+        <div>&copy; 2026 MET.ID - Ready Mix Concrete</div>
+        <div>Harga dapat berubah sewaktu-waktu.</div>
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
   <a class="wa-float" href="https://wa.me/628212564168?text=Halo%20MET.ID%2C%20saya%20ingin%20tanya%20harga%20dan%20pesan%20beton%20ready%20mix." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp MET.ID">
-    <span class="wa-tooltip">Chat via WhatsApp</span>
+    <span class="wa-tooltip">Chat WhatsApp</span>
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>
